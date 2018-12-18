@@ -1,0 +1,9 @@
+* Bruco for KAGRA
+We will modify the original bruco code (mainly develop =kagradata.py=) and manage it on the =kagra= branch in order to use bruco on the client workstations in Kamioka and on the main cluster in Kashiwa.
+
+** How to install
+#+BEGIN_SRC term
+> git clone https://github.com/gw-detchar/bruco.git
+> cd bruco
+> git checkout kagra
+#+END_SRC
